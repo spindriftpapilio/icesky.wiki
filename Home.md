@@ -1,5 +1,7 @@
 # icesky使用手册
 
+简体中文 · [English User Guide](https://github.com/spindriftpapilio/icesky/wiki/English-User-Guide)
+
 ## 启动与首次使用
 
 从GitHub下载发布文件，在包含`index.html`的目录中打开终端，执行以下命令：

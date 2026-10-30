@@ -1,3 +1,23 @@
+[简体中文使用手册](https://github.com/spindriftpapilio/icesky/wiki/Home)
+
+[English User Guide](https://github.com/spindriftpapilio/icesky/wiki/English-User-Guide)
+
+[English README](https://github.com/spindriftpapilio/icesky/blob/main/README.en.md)
+
+[Getting started](https://github.com/spindriftpapilio/icesky/wiki/English-User-Guide#getting-started)
+
+[Workspace and language switching](https://github.com/spindriftpapilio/icesky/wiki/English-User-Guide#the-workspace)
+
+[Sample Builder](https://github.com/spindriftpapilio/icesky/wiki/English-User-Guide#sample-builder-and-batch-export)
+
+[File tools](https://github.com/spindriftpapilio/icesky/wiki/English-User-Guide#images-and-qr-codes)
+
+[Model APIs](https://github.com/spindriftpapilio/icesky/wiki/English-User-Guide#model-apis-ai-rewriting-and-translation)
+
+[Troubleshooting](https://github.com/spindriftpapilio/icesky/wiki/English-User-Guide#saving-results-and-troubleshooting)
+
+---
+
 [使用手册](https://github.com/spindriftpapilio/icesky/wiki)
 
 [启动与首次使用](https://github.com/spindriftpapilio/icesky/wiki/Home#%E5%90%AF%E5%8A%A8%E4%B8%8E%E9%A6%96%E6%AC%A1%E4%BD%BF%E7%94%A8)
