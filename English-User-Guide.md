@@ -1,6 +1,6 @@
 # IceSky User Guide
 
-English · [简体中文](https://github.com/spindriftpapilio/icesky/wiki/Home) · [English README](https://github.com/spindriftpapilio/icesky/blob/main/README.en.md)
+English · [简体中文](https://github.com/spindriftpapilio/icesky/wiki/Chinese-User-Guide)
 
 This guide follows the English interface and uses local demonstration inputs containing `ICESKY_DEMO`. The screenshots were captured from the bilingual application. Model API settings are left empty, and no external model calls are made for the examples.
 
